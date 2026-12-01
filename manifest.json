@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Title Extractor",
-  "version": "1.0",
-  "description": "Extract titles safely using the Native Side Panel API",
+  "version": "3.0",
+  "description": "Extract stock asset titles from all major microstock markets using the Native Side Panel API",
   "permissions": [
     "sidePanel",
     "storage",
@@ -11,7 +11,27 @@
   "host_permissions": [
     "https://*.adobe.com/*",
     "https://*.freepik.com/*",
-    "https://*.magnific.com/*"
+    "https://*.magnific.com/*",
+    "https://*.shutterstock.com/*",
+    "https://*.istockphoto.com/*",
+    "https://*.gettyimages.com/*",
+    "https://*.gettyimages.co.uk/*",
+    "https://*.dreamstime.com/*",
+    "https://*.depositphotos.com/*",
+    "https://*.123rf.com/*",
+    "https://*.bigstockphoto.com/*",
+    "https://*.pixabay.com/*",
+    "https://*.unsplash.com/*",
+    "https://*.pexels.com/*",
+    "https://*.canva.com/*",
+    "https://*.alamy.com/*",
+    "https://*.pond5.com/*",
+    "https://*.vecteezy.com/*",
+    "https://*.envato.com/*",
+    "https://*.storyblocks.com/*",
+    "https://*.motionarray.com/*",
+    "https://*.artgrid.io/*",
+    "https://*.stocksy.com/*"
   ],
   "action": {
     "default_popup": "popup/popup.html",
@@ -38,13 +58,34 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://*.adobe.com/*"],
-      "js": ["scripts/providers/adobestock/adobestock.js"],
-      "run_at": "document_idle"
-    },
-    {
-      "matches": ["https://*.freepik.com/*", "https://*.magnific.com/*"],
-      "js": ["scripts/providers/freepik/freepik.js"],
+      "matches": [
+        "https://*.adobe.com/*",
+        "https://*.freepik.com/*",
+        "https://*.magnific.com/*",
+        "https://*.shutterstock.com/*",
+        "https://*.istockphoto.com/*",
+        "https://*.gettyimages.com/*",
+        "https://*.gettyimages.co.uk/*",
+        "https://*.dreamstime.com/*",
+        "https://*.depositphotos.com/*",
+        "https://*.123rf.com/*",
+        "https://*.bigstockphoto.com/*",
+        "https://*.pixabay.com/*",
+        "https://*.unsplash.com/*",
+        "https://*.pexels.com/*",
+        "https://*.canva.com/*",
+        "https://*.alamy.com/*",
+        "https://*.pond5.com/*",
+        "https://*.vecteezy.com/*",
+        "https://*.envato.com/*",
+        "https://*.storyblocks.com/*",
+        "https://*.motionarray.com/*",
+        "https://*.artgrid.io/*",
+        "https://*.stocksy.com/*"
+      ],
+      "js": [
+        "scripts/providers/universal.js"
+      ],
       "run_at": "document_idle"
     }
   ]
