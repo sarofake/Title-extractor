@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="panel">
+    <div class="header">
+      <div class="power-section">
+        <span class="label">Power</span>
+        <label class="switch">
+          <input type="checkbox" id="powerSwitch">
+          <span class="slider"></span>
+        </label>
+        <div class="spinner" id="spinner"></div>
+        <button id="forceBtn" class="force-btn" title="Refresh active page">Refresh</button>
+      </div>
+    </div>
+
+    <div class="data-area">
+      <div class="count-section">
+        <span class="count-label">Total Count:</span>
+        <span class="count-value" id="totalCount">0</span>
+      </div>
+      <div id="titleBox" class="title-box"></div>
+    </div>
+
+    <div class="footer">
+      <div class="nav-row">
+        <button id="homeBtn" class="nav-btn" title="Scroll to top">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1"/></svg>
+        </button>
+        <button id="pageUpBtn" class="nav-btn" title="Scroll up one page">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+        </button>
+        <button id="pageDownBtn" class="nav-btn" title="Scroll down one page">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <button id="endBtn" class="nav-btn" title="Scroll to bottom">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+        </button>
+      </div>
+      <div class="action-row">
+        <button id="copyBtn" class="action-btn copy-btn" title="Copy all titles">Copy</button>
+        <button id="clearBtn" class="action-btn clear-btn">Clear</button>
+      </div>
+      <div class="toggle-section">
+        <span class="label">Auto-Remove Duplicates</span>
+        <label class="switch">
+          <input type="checkbox" id="duplicateToggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

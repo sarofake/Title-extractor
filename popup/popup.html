@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <rect width="32" height="32" rx="6" fill="#2a2a2a"/>
+        <path d="M8 12h16M8 16h12M8 20h14" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <h1>Title Extractor</h1>
+    </div>
+    <p class="subtitle">Stealth Extraction via Native Side Panel</p>
+    <button id="openSidePanel" class="btn primary">
+      <span class="btn-icon">▣</span>
+      Open Side Panel
+    </button>
+    <button id="standaloneMode" class="btn secondary">
+      <span class="btn-icon">◇</span>
+      Standalone Mode
+    </button>
+    <p class="footnote">Standalone mode disables extraction by default</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
